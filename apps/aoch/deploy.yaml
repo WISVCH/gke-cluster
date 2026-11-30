@@ -53,7 +53,7 @@ spec:
                   name: aoch
                   key: session
             - name: leaderboard_id
-              value: "954860"
+              value: "5794852"
             - name: SECRET_KEY_BASE
               value: null
               valueFrom:
