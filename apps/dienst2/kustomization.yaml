@@ -9,4 +9,3 @@ resources:
   - healthcheck.yaml
   - networkpolicy.yaml
   - serviceaccount.yaml
-  - ilb-svc.yaml
