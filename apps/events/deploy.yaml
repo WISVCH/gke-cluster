@@ -132,8 +132,6 @@ spec:
               value: "true"
             - name: SPRING_PROFILES_ACTIVE
               value: production
-            - name: SPRING_HTTP_MULTIPART_MAX_FILE_SIZE
-              value: 5mb
             - name: JAVA_OPTS
               value: -Xms128m -Xmx192m
             - name: SPRING_DATASOURCE_USERNAME
@@ -197,6 +195,12 @@ spec:
                 secretKeyRef:
                   name: events
                   key: mollie-key
+            - name: EVENTS_REMINDERS_SECRET
+              value: null
+              valueFrom:
+                secretKeyRef:
+                  name: events-reminders
+                  key: reminders-secret
             - name: LINKS_GTC
               value: "https://ch.tudelft.nl/wp-content/uploads/General_terms_and_conditions-4.pdf"
             - name: LINKS_PASSES
