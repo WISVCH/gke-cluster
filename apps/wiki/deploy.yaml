@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: wiki
-          image: ghcr.io/wisvch/wiki:20261209-126-5cdc28f # {"$imagepolicy": "flux-system:wiki"}
+          image: ghcr.io/wisvch/wiki:20261209-129-bad6300 # {"$imagepolicy": "flux-system:wiki"}
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
