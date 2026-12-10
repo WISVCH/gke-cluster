@@ -65,7 +65,7 @@ spec:
               memory: 128Mi
       containers:
         - name: events
-          image: ghcr.io/wisvch/events:20261209-1031-a155ec8 # {"$imagepolicy": "flux-system:events"}
+          image: ghcr.io/wisvch/events:20261210-1034-34b7bce # {"$imagepolicy": "flux-system:events"}
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
