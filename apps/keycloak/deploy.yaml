@@ -67,7 +67,7 @@ spec:
               memory: 128Mi
       containers:
         - name: keycloak
-          image: ghcr.io/wisvch/keycloak-build:20261216-339-5181299 # {"$imagepolicy": "flux-system:keycloak"}
+          image: ghcr.io/wisvch/keycloak-build:20261222-356-61aff4f # {"$imagepolicy": "flux-system:keycloak"}
           args:
             - "start"
             - "--log-level=info,org.keycloak.broker.oidc:TRACE,org.keycloak.events:DEBUG,nl.tudelft.ch.login:TRACE"
