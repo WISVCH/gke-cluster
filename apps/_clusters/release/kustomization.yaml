@@ -20,7 +20,7 @@ resources:
   - ../../chpay
   - ../../cod
   # - ../../connect
-  - ../../dienst2
+  # - ../../dienst2
   - ../../events
   # - ../../flitcie
   # - ../../hackdelft
