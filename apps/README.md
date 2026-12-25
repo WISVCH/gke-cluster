@@ -31,3 +31,8 @@ valuesFrom:
 
 ## Charts
 CH uses charts for templating deployments for this repo. The charts of CH can be found in: https://github.com/WISVCH/charts. Charts are a way to update deployment specifics for apps while also providing default values and version support. It is suggested to read up on Helm charts at: https://helm.sh/.
+
+## Maintenance
+
+Set the app's `replicas` to `0` and its HTTPRoute backend to `maintenance`, port `80`.
+To restore, set replicas back to `1`, wait for readiness, then restore the original backend.

@@ -13,7 +13,7 @@ metadata:
 spec:
   serviceName: keycloak-discovery
   # Run with one replica to save resources, or with two replicas to allow for rolling updates for configuration changes
-  replicas: 1
+  replicas: 0 # Maintenance: restore to 1
   selector:
     matchLabels:
       app: keycloak

@@ -20,13 +20,14 @@ resources:
   - ../../chpay
   - ../../cod
   # - ../../connect
-  # - ../../dienst2
+  - ../../dienst2
   - ../../events
   # - ../../flitcie
   # - ../../hackdelft
   - ../../keycloak
   - ../../listmonk
   - ../../lucie
+  - ../../maintenance
   # - ../../match-rally
   - ../../narrowcast-content
   - ../../passes

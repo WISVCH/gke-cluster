@@ -12,5 +12,5 @@ spec:
   - login.ch.tudelft.nl
   rules:
   - backendRefs:
-    - name: keycloak
+    - name: maintenance # Maintenance: restore to keycloak
       port: 80

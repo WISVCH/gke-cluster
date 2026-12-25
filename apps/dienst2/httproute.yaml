@@ -12,5 +12,5 @@ spec:
     - dienst2.ch.tudelft.nl
   rules:
     - backendRefs:
-        - name: dienst2
+        - name: maintenance # Maintenance: restore to dienst2
           port: 80
