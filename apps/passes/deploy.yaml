@@ -27,7 +27,7 @@ spec:
             defaultMode: 420
       containers:
         - name: passes
-          image: ghcr.io/wisvch/passes:20261221-326-3970971 # {"$imagepolicy": "flux-system:passes"}
+          image: ghcr.io/wisvch/passes:20261225-332-171c311 # {"$imagepolicy": "flux-system:passes"}
           imagePullPolicy: IfNotPresent
           env:
             - name: APPLE_PASS_TYPE_IDENTIFIER
