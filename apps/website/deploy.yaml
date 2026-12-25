@@ -47,7 +47,7 @@ spec:
               memory: 64Mi
       containers:
         - name: website
-          image: ghcr.io/wisvch/website:20261220-139-8f06ed8 # {"$imagepolicy": "flux-system:website"}
+          image: ghcr.io/wisvch/website:20261225-142-2087000 # {"$imagepolicy": "flux-system:website"}
           imagePullPolicy: IfNotPresent
           ports:
             - name: backend-http
