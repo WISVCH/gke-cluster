@@ -66,7 +66,7 @@ spec:
                   mountPath: /token
           containers:
             - name: renovate
-              image: renovate/renovate:45.60.4@sha256:c45957525ce50a290d1b140ca5642d15affdcf9ec3580bead9455ba555076a47 # {"$imagepolicy": "flux-system:renovate"}
+              image: renovate/renovate:45.60.8@sha256:1b74caa14e7629fc76dc2ee39968b8e7d6a1035498c164a6229b260a0b94e01e # {"$imagepolicy": "flux-system:renovate"}
               imagePullPolicy: IfNotPresent
               command: ["/bin/sh", "-ec"]
               args:
