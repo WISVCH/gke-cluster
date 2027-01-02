@@ -64,7 +64,7 @@ spec:
               memory: 128Mi
       containers:
         - name: mand
-          image: ghcr.io/wisvch/mand:20261227-225-e523cbb # {"$imagepolicy": "flux-system:mand"}
+          image: ghcr.io/wisvch/mand:20270102-232-e523cbb # {"$imagepolicy": "flux-system:mand"}
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
